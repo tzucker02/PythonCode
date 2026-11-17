@@ -23,7 +23,11 @@ NOTE on Code: in order to download scripts:
 
 <b>Recently I discovered that some browsers will block downloads, thinking the site is downloading multiple files. To let this page download files anyway, there most likely will be an icon with a down arrow and a line through it next to the URL of this page. Click on that icon and choose to allow downloads (if you wish to do so).</b>
 
-<b>Note:<b> All MSI files are unsigned, which means that most computers will warn you against installing them. In order to install them you will need to select "Advanced" and "Run anyway". None of these contain anything that will harm your computer, but for now, the expense of obtaining a signing certificate for distribution of these files is problematic (in several ways). When this is no longer the case, I will put a note here.
+#
+***NOTE:***
+*All MSI files are unsigned, which means that most computers will warn you against installing them. In order to install them you will need to select "Advanced" and "Run anyway". None of these contain anything that will harm your computer, but for now, the expense of obtaining a signing certificate for distribution of these files is problematic (in several ways). When this is no longer the case, I will put a note here.* 
+#
+
 
 ### Executable Files
 #### (MSI files were built using <a href="https://briefcase.beeware.org/en/stable/" target="_blank">Beeware Briefcase</a>) - to open this link in a new tab use CTRL+Click or Command+Click on a MAC.

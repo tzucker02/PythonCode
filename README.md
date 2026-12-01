@@ -32,16 +32,15 @@ NOTE on Code: in order to download scripts:
 ### Executable Files
 #### (MSI files were built using <a href="https://briefcase.beeware.org/en/stable/" target="_blank">Beeware Briefcase</a>) - to open this link in a new tab use CTRL+Click or Command+Click on a MAC.
 ### 7-Day Trial 
-(After 7 days the application will no longer work. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far, that is only available as a paid version - one time payment from my sponsors page.
+(After 7 days the application will no longer work, unless a registration key is purchased. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far, that is only available as a paid version - one time payment from my sponsors page.
 [![Sponsor Me](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github&label=Sponsor%20Me)](https://github.com/sponsors/tzucker02)
-- [Check my Data](https://drive.google.com/uc?export=download&id=1N-8z-NM6EWJclob4hhuPxwFJ9evelTUK)
-- [Clean Directories](https://drive.google.com/uc?export=download&id=1dWXEt_wLrFsOoJip3zjQa1SrZtOtteXj)
-- [Download Links](https://drive.google.com/uc?export=download&id=1EnRT1b-ZzYdErAx85xPMPxiHQDHEFMmL)
-- [EDA Tools](https://drive.google.com/uc?export=download&id=1DC4dRAvWJFjjL6Z4OxfH418hrSDwuE0-)
-- [Image to Icon](https://drive.google.com/uc?export=download&id=1OLqvKhu9XM1cP2YumhJZIfvpAB7_CmIa)
-- [PDF Filler](https://drive.google.com/uc?export=download&id=1QwL5FudvLEj2cXh5DrK5rdBPzOffshhQ)
-- [Map Restaurants](https://drive.google.com/uc?export=download&id=1OdBFCMxnAzp_WCwfl9DmGRooaTBBNFiJ)
-- [Website Link Downloader](https://drive.google.com/uc?export=download&id=1SOeyB4q4Va9gh8GQfbkN-ctA6P2uPhc0)
+- [Check my Data](https://drive.google.com/uc?export=download&id=1jLaMYzCKUJKnIHSsLMYne35TLoK-N_5P)
+- [Clean Directories](https://drive.google.com/uc?export=download&id=1ME1s8mJhdYkMYH4IgMybCYM4qKVsSma3)
+- [Download Links](https://drive.google.com/uc?export=download&id=1-67cICQ9LT2RzVKb0-3Jfc2gV807MULY)
+- [EDA Tools](https://drive.google.com/uc?export=download&id=1iS-5FPAT1IqqFFahv1dytRkBYCD6tscg)
+- [Image to Icon](https://drive.google.com/uc?export=download&id=1mi6-26gbOWCnXVla0SpYDV1fxgO35oK7)
+- [PDF Filler](https://drive.google.com/uc?export=download&id=1149Z6VMHzFRO1L9V_AiKW7y0vz9CeYh0) 
+- [Map Restaurants](https://drive.google.com/uc?export=download&id=19-QvVxY8Q21Atu093l6cMvSWtMeg9oWe)
 ### Executable file for windows based computers (.exe)
 - [The Train, fit and evaluate different models script made into a Windows executable file](https://drive.google.com/open?id=1B8mkaOQVvBE9nw4PT-P-Zm4qtzm9Gnb8&usp=drive_fs) - note that this is a link to google drive since the file is too large for GitHub!
 <!--

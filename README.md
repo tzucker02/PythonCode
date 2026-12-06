@@ -35,12 +35,12 @@ NOTE on Code: in order to download scripts:
 (After 7 days the application will no longer work, unless a registration key is purchased. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far, that is only available as a paid version - one time payment from my sponsors page.
 [![Sponsor Me](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github&label=Sponsor%20Me)](https://github.com/sponsors/tzucker02)
 - [Check my Data](https://drive.google.com/file/d/1jLaMYzCKUJKnIHSsLMYne35TLoK-N_5P/view?usp=sharing)  
-- [Clean Directories](https://drive.google.com/uc?export=download&id=1ME1s8mJhdYkMYH4IgMybCYM4qKVsSma3)
-- [Download Links](https://drive.google.com/uc?export=download&id=1-67cICQ9LT2RzVKb0-3Jfc2gV807MULY)
-- [EDA Tools](https://drive.google.com/uc?export=download&id=1iS-5FPAT1IqqFFahv1dytRkBYCD6tscg)
-- [Image to Icon](https://drive.google.com/uc?export=download&id=1mi6-26gbOWCnXVla0SpYDV1fxgO35oK7)
-- [PDF Filler](https://drive.google.com/uc?export=download&id=1149Z6VMHzFRO1L9V_AiKW7y0vz9CeYh0) 
-- [Map Restaurants](https://drive.google.com/uc?export=download&id=19-QvVxY8Q21Atu093l6cMvSWtMeg9oWe)
+- [Clean Directories](https://drive.google.com/file/d/1ME1s8mJhdYkMYH4IgMybCYM4qKVsSma3/view?usp=sharing)
+- [Download Links](https://drive.google.com/file/d/1-67cICQ9LT2RzVKb0-3Jfc2gV807MULY/view?usp=sharing)
+- [EDA Tools](https://drive.google.com/file/d/1iS-5FPAT1IqqFFahv1dytRkBYCD6tscg/view?usp=sharing)
+- [Image to Icon](https://drive.google.com/file/d/1mi6-26gbOWCnXVla0SpYDV1fxgO35oK7/view?usp=sharing)
+- [PDF Filler](https://drive.google.com/file/d/1149Z6VMHzFRO1L9V_AiKW7y0vz9CeYh0/view?usp=sharing) 
+- [Map Restaurants](https://drive.google.com/file/d/19-QvVxY8Q21Atu093l6cMvSWtMeg9oWe/view?usp=sharing)
 ### Executable file for windows based computers (.exe)
 - [The Train, fit and evaluate different models script made into a Windows executable file](https://drive.google.com/open?id=1B8mkaOQVvBE9nw4PT-P-Zm4qtzm9Gnb8&usp=drive_fs) - note that this is a link to google drive since the file is too large for GitHub!
 <!--

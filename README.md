@@ -34,7 +34,7 @@ NOTE on Code: in order to download scripts:
 ### 7-Day Trial 
 (After 7 days the application will no longer work, unless a registration key is purchased. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far, that is only available as a paid version - one time payment from my sponsors page.
 [![Sponsor Me](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github&label=Sponsor%20Me)](https://github.com/sponsors/tzucker02)
-- [Check my Data](https://drive.google.com/uc?export=download&id=1jLaMYzCKUJKnIHSsLMYne35TLoK-N_5P)
+- [Check my Data](https://drive.google.com/file/d/1jLaMYzCKUJKnIHSsLMYne35TLoK-N_5P/view?usp=sharing)  
 - [Clean Directories](https://drive.google.com/uc?export=download&id=1ME1s8mJhdYkMYH4IgMybCYM4qKVsSma3)
 - [Download Links](https://drive.google.com/uc?export=download&id=1-67cICQ9LT2RzVKb0-3Jfc2gV807MULY)
 - [EDA Tools](https://drive.google.com/uc?export=download&id=1iS-5FPAT1IqqFFahv1dytRkBYCD6tscg)

@@ -32,7 +32,7 @@ NOTE on Code: in order to download scripts:
 ### Executable Files
 #### (MSI files were built using <a href="https://briefcase.beeware.org/en/stable/" target="_blank">Beeware Briefcase</a>) - to open this link in a new tab use CTRL+Click or Command+Click on a MAC.
 ### 7-Day Trial 
-(After 7 days the application will no longer work, unless a registration key is purchased. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far, that is only available as a paid version - one time payment from my sponsors page.
+(After 7 days the application will no longer work, unless a registration key is purchased. Otherwise they are fully functional.) There is one app, ***Python Functions***, which is the most extensive and all encompassing one by far (and also includes registration and downloads of all the other applications), that is only available as a paid version - one time payment from my sponsors page.
 [![Sponsor Me](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github&label=Sponsor%20Me)](https://github.com/sponsors/tzucker02)
 - [Check my Data](https://drive.google.com/file/d/1jLaMYzCKUJKnIHSsLMYne35TLoK-N_5P/view?usp=sharing)  
 - [Clean Directories](https://drive.google.com/file/d/1ME1s8mJhdYkMYH4IgMybCYM4qKVsSma3/view?usp=sharing)

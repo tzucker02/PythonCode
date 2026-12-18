@@ -54,7 +54,7 @@ NOTE on Code: in order to download scripts:
 - [Check My Data](https://drive.google.com/uc?export=download&id=1mpMVzONqj3yXFzFQi6yUuMhKl41dLg4W)
 -->
 ### Android
-- [Map of Restaurants app for Android - link](https://drive.google.com/uc?export=download&id=1SlfBPBpbOtR_Nnl4WR0Qf4S5fjlaPHyM)
+- [Map of Restaurants app for Android](https://drive.google.com/uc?export=download&id=1SlfBPBpbOtR_Nnl4WR0Qf4S5fjlaPHyM)
 ### Jupyter notebooks (.ipynb files)
 - [Train, fit and evaluate different models - most updated](https://github.com/tzucker02/PythonCode/blob/main/ModelEval.ipynb) - requests dataset path, dataset separator, and target (choice of available features)
 - [Run other Jupyter notebooks and put resultant timings in Python dictionary](https://github.com/tzucker02/PythonCode/blob/main/run_other_nb_with_timings.ipynb)
